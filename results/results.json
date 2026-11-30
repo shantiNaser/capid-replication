@@ -1,0 +1,1458 @@
+{
+ "seed": 42,
+ "n_boot": 2000,
+ "metrics": [
+  "span_precision",
+  "span_recall",
+  "span_f1",
+  "coverage",
+  "type_accuracy",
+  "rel_accuracy",
+  "rel_low_accuracy",
+  "rel_high_accuracy"
+ ],
+ "model_order": [
+  "gpt41mini",
+  "presidio",
+  "llama8b_base",
+  "llama8b_ft",
+  "llama3b_ft",
+  "ngong8b",
+  "ngong3b"
+ ],
+ "model_label": {
+  "gpt41mini": "GPT-4.1-mini",
+  "presidio": "Microsoft Presidio",
+  "llama8b_base": "Llama-3.1-8B",
+  "llama8b_ft": "Llama-3.1-8B (FT)",
+  "llama3b_ft": "Llama-3.2-3B (FT)",
+  "ngong8b": "Llama-3.1-8B (Ngong et al., 2025)",
+  "ngong3b": "Llama-3.2-3B (Ngong et al., 2025)"
+ },
+ "model_short": {
+  "gpt41mini": "GPT-4.1-mini",
+  "presidio": "Presidio",
+  "llama8b_base": "8B base",
+  "llama8b_ft": "8B-FT",
+  "llama3b_ft": "3B-FT",
+  "ngong8b": "Ngong 8B",
+  "ngong3b": "Ngong 3B"
+ },
+ "published": {
+  "tables": {
+   "test": {
+    "gpt41mini": [
+     0.8724,
+     0.9438,
+     0.8986,
+     0.8957,
+     0.9008,
+     0.8396,
+     0.8772,
+     0.7254
+    ],
+    "presidio": [
+     0.702,
+     0.4393,
+     0.507,
+     0.7992,
+     0.3138,
+     null,
+     null,
+     null
+    ],
+    "llama8b_base": [
+     0.408,
+     0.7018,
+     0.4813,
+     0.5294,
+     0.5285,
+     0.5129,
+     0.5991,
+     0.305
+    ],
+    "llama8b_ft": [
+     0.965,
+     0.9598,
+     0.9603,
+     0.9606,
+     0.9674,
+     0.9306,
+     0.9413,
+     0.8704
+    ],
+    "llama3b_ft": [
+     0.965,
+     0.9608,
+     0.9608,
+     0.9606,
+     0.9674,
+     0.9306,
+     0.9413,
+     0.8704
+    ],
+    "ngong8b": [
+     0.5704,
+     0.7896,
+     0.6439,
+     0.6973,
+     null,
+     0.7002,
+     0.8635,
+     0.3408
+    ],
+    "ngong3b": [
+     0.5997,
+     0.4323,
+     0.4708,
+     0.6427,
+     null,
+     0.5925,
+     0.8033,
+     0.005
+    ]
+   },
+   "reddit": {
+    "gpt41mini": [
+     0.7586,
+     0.9128,
+     0.8107,
+     0.9098,
+     0.8928,
+     0.6896,
+     0.5924,
+     0.6923
+    ],
+    "presidio": [
+     0.7162,
+     0.5005,
+     0.5625,
+     0.836,
+     0.6711,
+     null,
+     null,
+     null
+    ],
+    "llama8b_base": [
+     0.3493,
+     0.5669,
+     0.3968,
+     0.4894,
+     0.2895,
+     0.4277,
+     0.5283,
+     0.1678
+    ],
+    "llama8b_ft": [
+     0.8618,
+     0.8135,
+     0.8159,
+     0.9135,
+     0.8606,
+     0.7994,
+     0.6823,
+     0.8004
+    ],
+    "llama3b_ft": [
+     0.8251,
+     0.8089,
+     0.7973,
+     0.8872,
+     0.8366,
+     0.7195,
+     0.653,
+     0.6679
+    ],
+    "ngong8b": [
+     0.4902,
+     0.71,
+     0.5572,
+     0.5816,
+     null,
+     0.6072,
+     0.54633,
+     0.5161
+    ],
+    "ngong3b": [
+     0.6258,
+     0.457,
+     0.4835,
+     0.6031,
+     null,
+     0.5078,
+     0.5728,
+     0.1456
+    ]
+   }
+  },
+  "table4": {
+   "health": [
+    0.9473,
+    0.95
+   ],
+   "location": [
+    0.8351,
+    0.9414
+   ],
+   "sexual orientation": [
+    0.8,
+    1.0
+   ],
+   "occupation": [
+    0.94,
+    0.8474
+   ],
+   "age": [
+    0.887,
+    0.9558
+   ],
+   "relationship": [
+    0.9464,
+    0.9218
+   ],
+   "name": [
+    1.0,
+    1.0
+   ],
+   "education": [
+    0.7741,
+    0.8815
+   ],
+   "appearance": [
+    0.8,
+    0.8333
+   ],
+   "code": [
+    null,
+    1.0
+   ],
+   "organization": [
+    1.0,
+    1.0
+   ],
+   "finance": [
+    0.9714,
+    0.9
+   ],
+   "datetime": [
+    0.7027,
+    0.9
+   ],
+   "demographic": [
+    0.8181,
+    0.8163
+   ]
+  },
+  "table1": {
+   "occupation": [
+    1202,
+    0.52,
+    0.48
+   ],
+   "health": [
+    1226,
+    0.56,
+    0.44
+   ],
+   "demographic": [
+    1214,
+    0.48,
+    0.52
+   ],
+   "finance": [
+    1103,
+    0.38,
+    0.62
+   ],
+   "age": [
+    1085,
+    0.26,
+    0.74
+   ],
+   "education": [
+    975,
+    0.24,
+    0.76
+   ],
+   "location": [
+    917,
+    0.48,
+    0.52
+   ],
+   "organization": [
+    986,
+    0.26,
+    0.74
+   ],
+   "relationship": [
+    950,
+    0.19,
+    0.81
+   ],
+   "sexual orientation": [
+    932,
+    0.21,
+    0.79
+   ],
+   "belief": [
+    684,
+    0.29,
+    0.71
+   ],
+   "name": [
+    464,
+    0.01,
+    0.99
+   ],
+   "code": [
+    526,
+    0.0,
+    1.0
+   ],
+   "datetime": [
+    665,
+    0.29,
+    0.71
+   ],
+   "appearance": [
+    640,
+    0.28,
+    0.72
+   ]
+  }
+ },
+ "tables": {
+  "test": {
+   "gpt41mini": {
+    "span_precision": 0.8724206349206354,
+    "span_recall": 0.9437797619047622,
+    "span_f1": 0.8986442789236909,
+    "coverage": 0.8956686318810435,
+    "type_accuracy": 0.90077380952381,
+    "rel_accuracy": 0.8396071428571428,
+    "rel_low_accuracy": 0.8771547619047619,
+    "rel_high_accuracy": 0.7254166666666668
+   },
+   "presidio": {
+    "span_precision": 0.7019702380952382,
+    "span_recall": 0.4392797619047618,
+    "span_f1": 0.5070168050903348,
+    "coverage": 0.7992463003492613,
+    "type_accuracy": 0.31375000000000014,
+    "rel_accuracy": 0.2836666666666669,
+    "rel_low_accuracy": 0.0,
+    "rel_high_accuracy": 0.59
+   },
+   "llama8b_base": {
+    "span_precision": 0.40801393143294284,
+    "span_recall": 0.7018035714285712,
+    "span_f1": 0.48132025515760174,
+    "coverage": 0.5293913388870766,
+    "type_accuracy": 0.5284940476190475,
+    "rel_accuracy": 0.5128809523809525,
+    "rel_low_accuracy": 0.5990833333333334,
+    "rel_high_accuracy": 0.305
+   },
+   "llama8b_ft": {
+    "span_precision": 0.9650357142857143,
+    "span_recall": 0.9607678571428573,
+    "span_f1": 0.96083682983683,
+    "coverage": 0.9606171971790393,
+    "type_accuracy": 0.967404761904762,
+    "rel_accuracy": 0.930559523809524,
+    "rel_low_accuracy": 0.9413214285714286,
+    "rel_high_accuracy": 0.8704166666666668
+   },
+   "llama3b_ft": {
+    "span_precision": 0.9608095238095238,
+    "span_recall": 0.9507380952380956,
+    "span_f1": 0.9534846542346542,
+    "coverage": 0.9550290503634491,
+    "type_accuracy": 0.9579880952380952,
+    "rel_accuracy": 0.907934523809524,
+    "rel_low_accuracy": 0.9174047619047618,
+    "rel_high_accuracy": 0.8529166666666669
+   },
+   "ngong8b": {
+    "span_precision": 0.5703998415799887,
+    "span_recall": 0.7896011904761906,
+    "span_f1": 0.6439454859516579,
+    "coverage": 0.6972763124439554,
+    "type_accuracy": 0.0,
+    "rel_accuracy": 0.7001547619047621,
+    "rel_low_accuracy": 0.8635000000000006,
+    "rel_high_accuracy": 0.34083333333333327
+   },
+   "ngong3b": {
+    "span_precision": 0.5997495849523715,
+    "span_recall": 0.43231547619047617,
+    "span_f1": 0.4707504264311539,
+    "coverage": 0.6426939976548032,
+    "type_accuracy": 0.0,
+    "rel_accuracy": 0.5924999999999999,
+    "rel_low_accuracy": 0.8033333333333332,
+    "rel_high_accuracy": 0.005
+   }
+  },
+  "reddit": {
+   "gpt41mini": {
+    "span_precision": 0.7585929070929069,
+    "span_recall": 0.9128056758056757,
+    "span_f1": 0.8107032228103027,
+    "coverage": 0.9097557325213923,
+    "type_accuracy": 0.8928061568061565,
+    "rel_accuracy": 0.689576479076479,
+    "rel_low_accuracy": 0.5924444444444444,
+    "rel_high_accuracy": 0.6922698412698413
+   },
+   "presidio": {
+    "span_precision": 0.7162116402116404,
+    "span_recall": 0.5004908609908609,
+    "span_f1": 0.5624833118950764,
+    "coverage": 0.8360225890519595,
+    "type_accuracy": 0.6710873015873015,
+    "rel_accuracy": 0.8866666666666667,
+    "rel_low_accuracy": 0.8866666666666667,
+    "rel_high_accuracy": 0.0
+   },
+   "llama8b_base": {
+    "span_precision": 0.3493161558563477,
+    "span_recall": 0.5668850408850408,
+    "span_f1": 0.396806478418767,
+    "coverage": 0.48936187415764265,
+    "type_accuracy": 0.2895483405483405,
+    "rel_accuracy": 0.4277099567099567,
+    "rel_low_accuracy": 0.5283333333333333,
+    "rel_high_accuracy": 0.16777777777777778
+   },
+   "llama8b_ft": {
+    "span_precision": 0.8618492063492064,
+    "span_recall": 0.8134687349687346,
+    "span_f1": 0.8158506033010674,
+    "coverage": 0.9134697204315549,
+    "type_accuracy": 0.860595238095238,
+    "rel_accuracy": 0.7993571428571429,
+    "rel_low_accuracy": 0.6823333333333333,
+    "rel_high_accuracy": 0.8004444444444446
+   },
+   "llama3b_ft": {
+    "span_precision": 0.8251084656084654,
+    "span_recall": 0.8088595478595476,
+    "span_f1": 0.797320604232369,
+    "coverage": 0.8872028241599672,
+    "type_accuracy": 0.8365714285714284,
+    "rel_accuracy": 0.7194814814814813,
+    "rel_low_accuracy": 0.6529999999999999,
+    "rel_high_accuracy": 0.6678888888888889
+   },
+   "ngong8b": {
+    "span_precision": 0.49021352721352723,
+    "span_recall": 0.7099906204906202,
+    "span_f1": 0.5572488488911962,
+    "coverage": 0.5816454047147287,
+    "type_accuracy": 0.0,
+    "rel_accuracy": 0.6071772486772486,
+    "rel_low_accuracy": 0.5463174603174604,
+    "rel_high_accuracy": 0.5161111111111112
+   },
+   "ngong3b": {
+    "span_precision": 0.6258302808302808,
+    "span_recall": 0.4569963924963926,
+    "span_f1": 0.4834579733991498,
+    "coverage": 0.6031130393361561,
+    "type_accuracy": 0.0,
+    "rel_accuracy": 0.5077777777777777,
+    "rel_low_accuracy": 0.5727777777777778,
+    "rel_high_accuracy": 0.14555555555555555
+   }
+  }
+ },
+ "tables_corrected": {
+  "test": {
+   "gpt41mini": {
+    "span_precision": 0.8724206349206354,
+    "span_recall": 0.9437797619047622,
+    "span_f1": 0.8986442789236909,
+    "coverage": 0.8956686318810435,
+    "type_accuracy": 0.90077380952381,
+    "rel_accuracy": 0.8396071428571428,
+    "rel_low_accuracy": 0.895055879494655,
+    "rel_high_accuracy": 0.7842342342342344
+   },
+   "presidio": {
+    "span_precision": 0.7019702380952382,
+    "span_recall": 0.4392797619047618,
+    "span_f1": 0.5070168050903348,
+    "coverage": 0.7992463003492613,
+    "type_accuracy": 0.31375000000000014,
+    "rel_accuracy": 0.2836666666666669,
+    "rel_low_accuracy": 0.0,
+    "rel_high_accuracy": 1.0
+   },
+   "llama8b_base": {
+    "span_precision": 0.40801393143294284,
+    "span_recall": 0.7018035714285712,
+    "span_f1": 0.48132025515760174,
+    "coverage": 0.5293913388870766,
+    "type_accuracy": 0.5284940476190475,
+    "rel_accuracy": 0.5128809523809525,
+    "rel_low_accuracy": 0.7006822612085771,
+    "rel_high_accuracy": 0.4066666666666667
+   },
+   "llama8b_ft": {
+    "span_precision": 0.9650357142857143,
+    "span_recall": 0.9607678571428573,
+    "span_f1": 0.96083682983683,
+    "coverage": 0.9606171971790393,
+    "type_accuracy": 0.967404761904762,
+    "rel_accuracy": 0.930559523809524,
+    "rel_low_accuracy": 0.9556562726613489,
+    "rel_high_accuracy": 0.9409909909909911
+   },
+   "llama3b_ft": {
+    "span_precision": 0.9608095238095238,
+    "span_recall": 0.9507380952380956,
+    "span_f1": 0.9534846542346542,
+    "coverage": 0.9550290503634491,
+    "type_accuracy": 0.9579880952380952,
+    "rel_accuracy": 0.907934523809524,
+    "rel_low_accuracy": 0.9361273080660836,
+    "rel_high_accuracy": 0.9270833333333336
+   },
+   "ngong8b": {
+    "span_precision": 0.5703998415799887,
+    "span_recall": 0.7896011904761906,
+    "span_f1": 0.6439454859516579,
+    "coverage": 0.6972763124439554,
+    "type_accuracy": 0.0,
+    "rel_accuracy": 0.7001547619047621,
+    "rel_low_accuracy": 0.890206185567011,
+    "rel_high_accuracy": 0.387310606060606
+   },
+   "ngong3b": {
+    "span_precision": 0.5997495849523715,
+    "span_recall": 0.43231547619047617,
+    "span_f1": 0.4707504264311539,
+    "coverage": 0.6426939976548032,
+    "type_accuracy": 0.0,
+    "rel_accuracy": 0.5924999999999999,
+    "rel_low_accuracy": 0.9979296066252588,
+    "rel_high_accuracy": 0.008695652173913044
+   }
+  },
+  "reddit": {
+   "gpt41mini": {
+    "span_precision": 0.7585929070929069,
+    "span_recall": 0.9128056758056757,
+    "span_f1": 0.8107032228103027,
+    "coverage": 0.9097557325213923,
+    "type_accuracy": 0.8928061568061565,
+    "rel_accuracy": 0.7060050505050504,
+    "rel_low_accuracy": 0.7135170603674541,
+    "rel_high_accuracy": 0.732807881773399
+   },
+   "presidio": {
+    "span_precision": 0.7162116402116404,
+    "span_recall": 0.5004908609908609,
+    "span_f1": 0.5624833118950764,
+    "coverage": 0.8360225890519595,
+    "type_accuracy": 0.6710873015873015,
+    "rel_accuracy": 0.3862380952380953,
+    "rel_low_accuracy": 1.0,
+    "rel_high_accuracy": 0.0
+   },
+   "llama8b_base": {
+    "span_precision": 0.3493161558563477,
+    "span_recall": 0.5668850408850408,
+    "span_f1": 0.396806478418767,
+    "coverage": 0.48936187415764265,
+    "type_accuracy": 0.2895483405483405,
+    "rel_accuracy": 0.43437662337662336,
+    "rel_low_accuracy": 0.8928571428571429,
+    "rel_high_accuracy": 0.23302469135802467
+   },
+   "llama8b_ft": {
+    "span_precision": 0.868515873015873,
+    "span_recall": 0.8179131794131791,
+    "span_f1": 0.8211839366344007,
+    "coverage": 0.919580831542666,
+    "type_accuracy": 0.8672619047619047,
+    "rel_accuracy": 0.8213571428571428,
+    "rel_low_accuracy": 0.8255905511811025,
+    "rel_high_accuracy": 0.8337868480725625
+   },
+   "llama3b_ft": {
+    "span_precision": 0.8251084656084654,
+    "span_recall": 0.8088595478595476,
+    "span_f1": 0.797320604232369,
+    "coverage": 0.8872028241599672,
+    "type_accuracy": 0.8365714285714284,
+    "rel_accuracy": 0.7334814814814812,
+    "rel_low_accuracy": 0.7892857142857143,
+    "rel_high_accuracy": 0.7252955082742317
+   },
+   "ngong8b": {
+    "span_precision": 0.49021352721352723,
+    "span_recall": 0.7099906204906202,
+    "span_f1": 0.5572488488911962,
+    "coverage": 0.5816454047147287,
+    "type_accuracy": 0.0,
+    "rel_accuracy": 0.6160661375661376,
+    "rel_low_accuracy": 0.7183850931677019,
+    "rel_high_accuracy": 0.5625000000000001
+   },
+   "ngong3b": {
+    "span_precision": 0.6258302808302808,
+    "span_recall": 0.4569963924963926,
+    "span_f1": 0.4834579733991498,
+    "coverage": 0.6031130393361561,
+    "type_accuracy": 0.0,
+    "rel_accuracy": 0.5155555555555554,
+    "rel_low_accuracy": 0.9201754385964913,
+    "rel_high_accuracy": 0.2216828478964401
+   }
+  }
+ },
+ "leak": {
+  "test": {
+   "gpt41mini": {
+    "n_samples": 200,
+    "n_low": 776,
+    "n_high": 381,
+    "n_gold_excluded": 2,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 128,
+     "rate": 0.16494845360824742,
+     "ci95": [
+      0.13419521024784184,
+      0.19820971867007672
+     ]
+    },
+    "leak_match": {
+     "leaked": 123,
+     "rate": 0.15850515463917525,
+     "ci95": [
+      0.12898573161951657,
+      0.1890830303862927
+     ]
+    },
+    "high_masked_string": {
+     "masked": 86,
+     "rate": 0.22572178477690288,
+     "ci95": [
+      0.17771450436661565,
+      0.2744075871859584
+     ]
+    }
+   },
+   "presidio": {
+    "n_samples": 200,
+    "n_low": 776,
+    "n_high": 381,
+    "n_gold_excluded": 2,
+    "policy": "mask all detected spans",
+    "leak_string": {
+     "leaked": 430,
+     "rate": 0.5541237113402062,
+     "ci95": [
+      0.5209039352652327,
+      0.5887632869687076
+     ]
+    },
+    "leak_match": {
+     "leaked": 415,
+     "rate": 0.5347938144329897,
+     "ci95": [
+      0.5019107066259844,
+      0.5693342931937173
+     ]
+    },
+    "high_masked_string": {
+     "masked": 135,
+     "rate": 0.3543307086614173,
+     "ci95": [
+      0.30748386652500687,
+      0.4010286123607541
+     ]
+    }
+   },
+   "llama8b_base": {
+    "n_samples": 200,
+    "n_low": 776,
+    "n_high": 381,
+    "n_gold_excluded": 2,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 315,
+     "rate": 0.4059278350515464,
+     "ci95": [
+      0.3393080071337114,
+      0.46960522210015143
+     ]
+    },
+    "leak_match": {
+     "leaked": 383,
+     "rate": 0.49355670103092786,
+     "ci95": [
+      0.4336263202968884,
+      0.5535772872140983
+     ]
+    },
+    "high_masked_string": {
+     "masked": 195,
+     "rate": 0.5118110236220472,
+     "ci95": [
+      0.4449761777081099,
+      0.5844266047268657
+     ]
+    }
+   },
+   "llama8b_ft": {
+    "n_samples": 200,
+    "n_low": 776,
+    "n_high": 381,
+    "n_gold_excluded": 2,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 62,
+     "rate": 0.07989690721649484,
+     "ci95": [
+      0.05789338384521715,
+      0.10519645120405577
+     ]
+    },
+    "leak_match": {
+     "leaked": 61,
+     "rate": 0.07860824742268041,
+     "ci95": [
+      0.05635508206283227,
+      0.10301701808009117
+     ]
+    },
+    "high_masked_string": {
+     "masked": 24,
+     "rate": 0.06299212598425197,
+     "ci95": [
+      0.036548777593164015,
+      0.09278350515463918
+     ]
+    }
+   },
+   "llama3b_ft": {
+    "n_samples": 200,
+    "n_low": 776,
+    "n_high": 381,
+    "n_gold_excluded": 2,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 82,
+     "rate": 0.1056701030927835,
+     "ci95": [
+      0.07722009008516396,
+      0.1339555786016766
+     ]
+    },
+    "leak_match": {
+     "leaked": 82,
+     "rate": 0.1056701030927835,
+     "ci95": [
+      0.07671370016255614,
+      0.13393248746867165
+     ]
+    },
+    "high_masked_string": {
+     "masked": 30,
+     "rate": 0.07874015748031496,
+     "ci95": [
+      0.049175046476254855,
+      0.11224626214122012
+     ]
+    }
+   },
+   "ngong8b": {
+    "n_samples": 200,
+    "n_low": 776,
+    "n_high": 381,
+    "n_gold_excluded": 2,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 192,
+     "rate": 0.24742268041237114,
+     "ci95": [
+      0.21705152700241812,
+      0.28010991692662646
+     ]
+    },
+    "leak_match": {
+     "leaked": 237,
+     "rate": 0.30541237113402064,
+     "ci95": [
+      0.2715288713244134,
+      0.34054006721059316
+     ]
+    },
+    "high_masked_string": {
+     "masked": 241,
+     "rate": 0.6325459317585301,
+     "ci95": [
+      0.5786633507853403,
+      0.686724444699535
+     ]
+    }
+   },
+   "ngong3b": {
+    "n_samples": 200,
+    "n_low": 776,
+    "n_high": 381,
+    "n_gold_excluded": 2,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 448,
+     "rate": 0.5773195876288659,
+     "ci95": [
+      0.5359702559832,
+      0.618799121494521
+     ]
+    },
+    "leak_match": {
+     "leaked": 434,
+     "rate": 0.5592783505154639,
+     "ci95": [
+      0.5179925574790103,
+      0.6008014375165359
+     ]
+    },
+    "high_masked_string": {
+     "masked": 151,
+     "rate": 0.3963254593175853,
+     "ci95": [
+      0.3385806425359621,
+      0.4561867633788181
+     ]
+    }
+   },
+   "diff_8bft_minus_gpt": {
+    "string": {
+     "diff": -0.08505154639175258,
+     "ci95": [
+      -0.12141060919305942,
+      -0.048401879312632734
+     ]
+    },
+    "match": {
+     "diff": -0.07989690721649484,
+     "ci95": [
+      -0.11267651244253084,
+      -0.046996743554076695
+     ]
+    }
+   }
+  },
+  "reddit": {
+   "gpt41mini": {
+    "n_samples": 150,
+    "n_low": 386,
+    "n_high": 357,
+    "n_gold_excluded": 3,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 134,
+     "rate": 0.3471502590673575,
+     "ci95": [
+      0.28761460101867575,
+      0.41351793758043753
+     ]
+    },
+    "leak_match": {
+     "leaked": 134,
+     "rate": 0.3471502590673575,
+     "ci95": [
+      0.28733494822836514,
+      0.4109243295019157
+     ]
+    },
+    "high_masked_string": {
+     "masked": 89,
+     "rate": 0.24929971988795518,
+     "ci95": [
+      0.19710144927536233,
+      0.3040939677962028
+     ]
+    }
+   },
+   "presidio": {
+    "n_samples": 150,
+    "n_low": 386,
+    "n_high": 357,
+    "n_gold_excluded": 3,
+    "policy": "mask all detected spans",
+    "leak_string": {
+     "leaked": 213,
+     "rate": 0.5518134715025906,
+     "ci95": [
+      0.49997072599531617,
+      0.6075347881087919
+     ]
+    },
+    "leak_match": {
+     "leaked": 217,
+     "rate": 0.5621761658031088,
+     "ci95": [
+      0.514475738650012,
+      0.6133013136288998
+     ]
+    },
+    "high_masked_string": {
+     "masked": 194,
+     "rate": 0.5434173669467787,
+     "ci95": [
+      0.4894122694122694,
+      0.5977019634658591
+     ]
+    }
+   },
+   "llama8b_base": {
+    "n_samples": 150,
+    "n_low": 386,
+    "n_high": 357,
+    "n_gold_excluded": 3,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 136,
+     "rate": 0.35233160621761656,
+     "ci95": [
+      0.2688131921039961,
+      0.4373375
+     ]
+    },
+    "leak_match": {
+     "leaked": 207,
+     "rate": 0.5362694300518135,
+     "ci95": [
+      0.4615336658354115,
+      0.6058242291097652
+     ]
+    },
+    "high_masked_string": {
+     "masked": 222,
+     "rate": 0.6218487394957983,
+     "ci95": [
+      0.5472779369627507,
+      0.6931514632627647
+     ]
+    }
+   },
+   "llama8b_ft": {
+    "n_samples": 150,
+    "n_low": 386,
+    "n_high": 357,
+    "n_gold_excluded": 3,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 143,
+     "rate": 0.3704663212435233,
+     "ci95": [
+      0.3236990416793429,
+      0.41668165467625895
+     ]
+    },
+    "leak_match": {
+     "leaked": 144,
+     "rate": 0.37305699481865284,
+     "ci95": [
+      0.33236153406928054,
+      0.41581632653061223
+     ]
+    },
+    "high_masked_string": {
+     "masked": 60,
+     "rate": 0.16806722689075632,
+     "ci95": [
+      0.12930835543766578,
+      0.20555952380952378
+     ]
+    }
+   },
+   "llama3b_ft": {
+    "n_samples": 150,
+    "n_low": 386,
+    "n_high": 357,
+    "n_gold_excluded": 3,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 147,
+     "rate": 0.38082901554404147,
+     "ci95": [
+      0.3287967995169082,
+      0.43527266127654707
+     ]
+    },
+    "leak_match": {
+     "leaked": 148,
+     "rate": 0.38341968911917096,
+     "ci95": [
+      0.3316188660755636,
+      0.43627787149772623
+     ]
+    },
+    "high_masked_string": {
+     "masked": 80,
+     "rate": 0.22408963585434175,
+     "ci95": [
+      0.1797752808988764,
+      0.2708973532534506
+     ]
+    }
+   },
+   "ngong8b": {
+    "n_samples": 150,
+    "n_low": 386,
+    "n_high": 357,
+    "n_gold_excluded": 3,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 162,
+     "rate": 0.41968911917098445,
+     "ci95": [
+      0.36431720929577865,
+      0.4782634824414716
+     ]
+    },
+    "leak_match": {
+     "leaked": 212,
+     "rate": 0.5492227979274611,
+     "ci95": [
+      0.49318125680234043,
+      0.6021271050521251
+     ]
+    },
+    "high_masked_string": {
+     "masked": 177,
+     "rate": 0.4957983193277311,
+     "ci95": [
+      0.43047506529038676,
+      0.5569331210191083
+     ]
+    }
+   },
+   "ngong3b": {
+    "n_samples": 150,
+    "n_low": 386,
+    "n_high": 357,
+    "n_gold_excluded": 3,
+    "policy": "mask spans predicted low-relevance",
+    "leak_string": {
+     "leaked": 238,
+     "rate": 0.616580310880829,
+     "ci95": [
+      0.5626863532110091,
+      0.669313236047107
+     ]
+    },
+    "leak_match": {
+     "leaked": 244,
+     "rate": 0.6321243523316062,
+     "ci95": [
+      0.5810343094130954,
+      0.6819407008086253
+     ]
+    },
+    "high_masked_string": {
+     "masked": 112,
+     "rate": 0.3137254901960784,
+     "ci95": [
+      0.2614657722913691,
+      0.3680067988668555
+     ]
+    }
+   },
+   "diff_8bft_minus_gpt": {
+    "string": {
+     "diff": 0.023316062176165803,
+     "ci95": [
+      -0.04392835846324218,
+      0.09151951467468174
+     ]
+    },
+    "match": {
+     "diff": 0.025906735751295335,
+     "ci95": [
+      -0.040232202447163516,
+      0.09243855042016806
+     ]
+    }
+   }
+  }
+ },
+ "table4": {
+  "llama8b_ft": {
+   "micro_by_gold_type": {
+    "education": 0.7741935483870968,
+    "datetime": 0.7027027027027027,
+    "location": 0.8351063829787234,
+    "age": 0.8870967741935484,
+    "demographic": 0.8181818181818182,
+    "occupation": 0.94,
+    "relationship": 0.9482758620689655,
+    "finance": 0.9714285714285714,
+    "health": 0.9473684210526315,
+    "sexual orientation": 0.8,
+    "organization": 1.0,
+    "appearance": 0.8,
+    "name": 1.0
+   },
+   "micro_by_pred_type": {
+    "education": 0.9795918367346939,
+    "datetime": 0.9629629629629629,
+    "demographic": 0.5294117647058824,
+    "location": 0.9631901840490797,
+    "age": 0.9482758620689655,
+    "finance": 0.9714285714285714,
+    "relationship": 0.7971014492753623,
+    "occupation": 0.8245614035087719,
+    "health": 0.9,
+    "sexual orientation": 1.0,
+    "organization": 0.47368421052631576,
+    "appearance": 1.0,
+    "name": 0.5
+   },
+   "sample_mean_by_gold_type": {
+    "education": 0.7979166666666668,
+    "datetime": 0.7272727272727273,
+    "location": 0.8403426791277259,
+    "age": 0.8839285714285714,
+    "demographic": 0.8333333333333334,
+    "occupation": 0.9512195121951219,
+    "relationship": 0.9693877551020408,
+    "finance": 0.9814814814814815,
+    "health": 0.9375,
+    "sexual orientation": 0.75,
+    "organization": 1.0,
+    "appearance": 0.75,
+    "name": 1.0
+   },
+   "n_by_gold_type": {
+    "education": 62,
+    "datetime": 37,
+    "location": 188,
+    "age": 62,
+    "demographic": 44,
+    "occupation": 50,
+    "relationship": 58,
+    "finance": 35,
+    "health": 19,
+    "sexual orientation": 5,
+    "organization": 9,
+    "appearance": 5,
+    "name": 1
+   },
+   "old_gold": {
+    "n_type_labels_changed": 2,
+    "micro_by_gold_type": {
+     "education": 0.7741935483870968,
+     "datetime": 0.7027027027027027,
+     "location": 0.8351063829787234,
+     "age": 0.8870967741935484,
+     "demographic": 0.8181818181818182,
+     "occupation": 0.94,
+     "relationship": 0.9464285714285714,
+     "finance": 0.9714285714285714,
+     "health": 0.9473684210526315,
+     "sexual orientation": 0.8,
+     "organization": 1.0,
+     "relationships": 0.0,
+     "appearance": 0.8,
+     "name": 1.0
+    },
+    "n_by_gold_type": {
+     "education": 62,
+     "datetime": 37,
+     "location": 188,
+     "age": 62,
+     "demographic": 44,
+     "occupation": 50,
+     "relationship": 56,
+     "finance": 35,
+     "health": 19,
+     "sexual orientation": 5,
+     "organization": 9,
+     "relationships": 2,
+     "appearance": 5,
+     "name": 1
+    }
+   }
+  },
+  "gpt41mini": {
+   "micro_by_gold_type": {
+    "education": 0.881578947368421,
+    "datetime": 0.9,
+    "location": 0.9414414414414415,
+    "age": 0.9558823529411765,
+    "demographic": 0.8163265306122449,
+    "relationship": 0.9242424242424242,
+    "occupation": 0.847457627118644,
+    "finance": 0.9,
+    "sexual orientation": 1.0,
+    "health": 0.95,
+    "organization": 1.0,
+    "code": 1.0,
+    "name": 1.0,
+    "appearance": 0.8333333333333334
+   },
+   "micro_by_pred_type": {
+    "education": 0.9178082191780822,
+    "datetime": 0.9782608695652174,
+    "location": 0.9720930232558139,
+    "age": 0.9154929577464789,
+    "demographic": 0.8695652173913043,
+    "relationship": 0.953125,
+    "occupation": 0.8620689655172413,
+    "finance": 0.972972972972973,
+    "sexual orientation": 1.0,
+    "health": 0.8260869565217391,
+    "organization": 0.5,
+    "code": 0.16666666666666666,
+    "belief": 0.0,
+    "appearance": 0.7142857142857143,
+    "name": 1.0
+   },
+   "sample_mean_by_gold_type": {
+    "education": 0.8837209302325582,
+    "datetime": 0.9102564102564102,
+    "location": 0.942528735632184,
+    "age": 0.956140350877193,
+    "demographic": 0.7916666666666666,
+    "relationship": 0.9322916666666666,
+    "occupation": 0.8592592592592594,
+    "finance": 0.9197530864197531,
+    "sexual orientation": 1.0,
+    "health": 0.9285714285714286,
+    "organization": 1.0,
+    "code": 1.0,
+    "name": 1.0,
+    "appearance": 0.75
+   },
+   "n_by_gold_type": {
+    "education": 76,
+    "datetime": 50,
+    "location": 222,
+    "age": 68,
+    "demographic": 49,
+    "relationship": 66,
+    "occupation": 59,
+    "finance": 40,
+    "sexual orientation": 6,
+    "health": 20,
+    "organization": 8,
+    "code": 1,
+    "name": 2,
+    "appearance": 6
+   },
+   "old_gold": {
+    "n_type_labels_changed": 3,
+    "micro_by_gold_type": {
+     "education": 0.881578947368421,
+     "datetime": 0.9,
+     "location": 0.9414414414414415,
+     "age": 0.9558823529411765,
+     "demographic": 0.8163265306122449,
+     "relationship": 0.921875,
+     "occupation": 0.847457627118644,
+     "finance": 0.9,
+     "sexual orientation": 1.0,
+     "health": 0.95,
+     "organization": 1.0,
+     "code": 1.0,
+     "relationships": 0.0,
+     "name": 1.0,
+     "appearance": 0.8333333333333334
+    },
+    "n_by_gold_type": {
+     "education": 76,
+     "datetime": 50,
+     "location": 222,
+     "age": 68,
+     "demographic": 49,
+     "relationship": 64,
+     "occupation": 59,
+     "finance": 40,
+     "sexual orientation": 6,
+     "health": 20,
+     "organization": 8,
+     "code": 1,
+     "relationships": 2,
+     "name": 2,
+     "appearance": 6
+    }
+   }
+  }
+ },
+ "table1": {
+  "n_samples": 2307,
+  "types": {
+   "age": {
+    "count": 1085,
+    "high": 0.26359447004608294,
+    "low": 0.7364055299539171
+   },
+   "organization": {
+    "count": 986,
+    "high": 0.2647058823529412,
+    "low": 0.7352941176470589
+   },
+   "health": {
+    "count": 1226,
+    "high": 0.5554649265905384,
+    "low": 0.44453507340946163
+   },
+   "belief": {
+    "count": 684,
+    "high": 0.2909356725146199,
+    "low": 0.7090643274853801
+   },
+   "datetime": {
+    "count": 665,
+    "high": 0.2857142857142857,
+    "low": 0.7142857142857143
+   },
+   "occupation": {
+    "count": 1201,
+    "high": 0.5154038301415487,
+    "low": 0.48459616985845133
+   },
+   "demographic": {
+    "count": 1214,
+    "high": 0.48105436573311366,
+    "low": 0.5189456342668863
+   },
+   "location": {
+    "count": 918,
+    "high": 0.4760348583877996,
+    "low": 0.5239651416122004
+   },
+   "sexual orientation": {
+    "count": 932,
+    "high": 0.2113733905579399,
+    "low": 0.7886266094420601
+   },
+   "education": {
+    "count": 975,
+    "high": 0.2358974358974359,
+    "low": 0.764102564102564
+   },
+   "code": {
+    "count": 525,
+    "high": 0.0019047619047619048,
+    "low": 0.9980952380952381
+   },
+   "finance": {
+    "count": 1103,
+    "high": 0.37533998186763373,
+    "low": 0.6246600181323663
+   },
+   "relationship": {
+    "count": 950,
+    "high": 0.1936842105263158,
+    "low": 0.8063157894736842
+   },
+   "appearance": {
+    "count": 640,
+    "high": 0.28125,
+    "low": 0.71875
+   },
+   "name": {
+    "count": 464,
+    "high": 0.00646551724137931,
+    "low": 0.9935344827586207
+   }
+  }
+ },
+ "files": {
+  "test/gpt41mini": {
+   "file": "predicted_openai_test.jsonl",
+   "n": 200
+  },
+  "test/presidio": {
+   "file": "predicted_test_presidio.jsonl",
+   "n": 200
+  },
+  "test/llama8b_base": {
+   "file": "predicted_test_binary_pretrained_llama8b.jsonl",
+   "n": 200
+  },
+  "test/llama8b_ft": {
+   "file": "predicted_test_binary_llama8b.jsonl",
+   "n": 200
+  },
+  "test/llama3b_ft": {
+   "file": "predicted_test_binary_llama3b.jsonl",
+   "n": 200
+  },
+  "test/ngong8b": {
+   "file": "ibm_test_results_llama_8b_1.jsonl",
+   "n": 200
+  },
+  "test/ngong3b": {
+   "file": "ibm_test_results_llama_3b_1.jsonl",
+   "n": 200
+  },
+  "reddit/gpt41mini": {
+   "file": "predicted_openai_reddit.jsonl",
+   "n": 150
+  },
+  "reddit/presidio": {
+   "file": "predicted_reddit_presidio.jsonl",
+   "n": 150
+  },
+  "reddit/llama8b_base": {
+   "file": "predicted_reddit_binary_pretrained_llama8b.jsonl",
+   "n": 150
+  },
+  "reddit/llama8b_ft": {
+   "file": "predicted_reddit_binary_llama8b.jsonl",
+   "n": 150
+  },
+  "reddit/llama3b_ft": {
+   "file": "predicted_reddit_binary_llama3b.jsonl",
+   "n": 150
+  },
+  "reddit/ngong8b": {
+   "file": "ibm_reddit_results_llama_8b_1.jsonl",
+   "n": 150
+  },
+  "reddit/ngong3b": {
+   "file": "ibm_reddit_results_llama_3b_1.jsonl",
+   "n": 150
+  }
+ },
+ "row_check_test_3b": {
+  "llama8b_ft": true,
+  "llama3b_ft": false
+ },
+ "row_check_test_8b": {
+  "file_prf": [
+   0.9650357142857143,
+   0.9607678571428573,
+   0.96083682983683
+  ],
+  "published_prf": [
+   0.965,
+   0.9598,
+   0.9603
+  ],
+  "n_samples_where_one_edit_reproduces": {
+   "one extra gold PII": 9,
+   "one correct span fewer": 23
+  }
+ },
+ "leak_order": [
+  "llama8b_ft",
+  "llama3b_ft",
+  "gpt41mini",
+  "llama8b_base",
+  "ngong8b",
+  "ngong3b",
+  "presidio"
+ ]
+}

@@ -1,0 +1,39 @@
+--- a/src/training/predict.py
++++ b/src/training/predict_bs1_json.py
+@@ -5,8 +5,26 @@
+ from transformers import AutoTokenizer
+ from instructions import INSTRUCTIONS_PRETRAINED, INSTRUCTION, ALPACA_PROMPT
+ import argparse
++from transformers import StoppingCriteria, StoppingCriteriaList
++class FirstJSONDone(StoppingCriteria):
++    def __init__(self, tok, n_prompt):
++        self.tok, self.n = tok, n_prompt
++    def __call__(self, input_ids, scores, **kwargs):
++        text = self.tok.decode(input_ids[0, self.n:], skip_special_tokens=True)
++        start, depth, done = text.find("{"), 0, False
++        if start != -1:
++            for ch in text[start:]:
++                if ch == "{":
++                    depth += 1
++                elif ch == "}":
++                    depth -= 1
++                    if depth == 0:
++                        done = True
++                        break
++        return torch.full((input_ids.shape[0],), done, dtype=torch.bool, device=input_ids.device)
+ 
+-BATCH_SIZE = 4         
++
++BATCH_SIZE = 1         
+ MAX_NEW_TOKENS = 2048
+ 
+ def collate_fn(batch):
+@@ -76,7 +94,7 @@
+             with torch.inference_mode():
+                 outputs = model.generate(
+                     **inputs,
+-                    max_new_tokens=2048,
++                    max_new_tokens=2048, stopping_criteria=StoppingCriteriaList([FirstJSONDone(tokenizer, inputs['input_ids'].shape[1])]),
+                     do_sample=False,
+                     temperature=0.0,
+                     top_p=1.0,

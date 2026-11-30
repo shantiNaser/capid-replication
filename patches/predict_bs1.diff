@@ -1,0 +1,11 @@
+--- a/src/training/predict.py
++++ b/src/training/predict_bs1.py
+@@ -6,7 +6,7 @@
+ from instructions import INSTRUCTIONS_PRETRAINED, INSTRUCTION, ALPACA_PROMPT
+ import argparse
+ 
+-BATCH_SIZE = 4         
++BATCH_SIZE = 1         
+ MAX_NEW_TOKENS = 2048
+ 
+ def collate_fn(batch):
